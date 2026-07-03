@@ -72,10 +72,6 @@ I mainly work with **Laravel**, **React**, **Next.js**, APIs, dashboards, busine
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dev-jeyelscott&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dev-jeyelscott&layout=compact&theme=tokyonight)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=dev-jeyelscott&theme=tokyonight)
 
 ---
