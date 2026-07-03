@@ -102,5 +102,5 @@ A low-code workflow and API automation platform designed to help users build, co
 ## 📫 Let's Connect
 
 - GitHub: [https://github.com/dev-jeyelscott](https://github.com/dev-jeyelscott)
-- LinkedIn: [[https://www.linkedin.com/in/john-leward-escote](https://www.linkedin.com/in/john-leward-escote/)]
-- Portfolio: [[https://jlescote.vercel.app](https://jlescote.vercel.app/)]
+- LinkedIn: [https://www.linkedin.com/in/john-leward-escote](https://www.linkedin.com/in/john-leward-escote/)
+- Portfolio: [https://jlescote.vercel.app](https://jlescote.vercel.app/)
